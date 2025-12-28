@@ -1,0 +1,1 @@
+Developed a Fake News Detection system in Python using TF-IDF for text analysis. Evaluated Passive Aggressive, SVC, and Random Forest models to classify data as Real or Fake. Leveraged Pandas, NumPy, and Scikit-learn for processing, with Matplotlib and Seaborn for performance visualization and accuracy metrics.
